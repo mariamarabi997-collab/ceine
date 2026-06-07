@@ -1,0 +1,23 @@
+Project Name:
+The Morfity Development Department Website
+
+Live Website:
+https://celine-web-morfity.netlify.app/
+
+Source Code:
+Included in FINAL-WEBSITE.zip
+
+Submission Date:
+June 2026
+
+Notes:
+This project includes a fully functional multi-page website featuring:
+- Home
+- About Development Department
+- Services
+- Case Studies
+- Portfolio
+- Technology Stack
+- Contact
+
+The website is deployed and publicly accessible through the URL above.
